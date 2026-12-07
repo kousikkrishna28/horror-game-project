@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Build (if used later)
+node_modules/
+dist/
+
+# Logs & temporary files
+*.log
+.DS_Store
+Thumbs.db
+tmp/
